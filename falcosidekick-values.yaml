@@ -1,0 +1,6 @@
+falcosidekick:
+  enabled: true
+
+  config:
+    webhook:
+      address: http://soc-backend:8000/alerts/falco

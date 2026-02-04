@@ -1,0 +1,16 @@
+falcosidekick:
+  enabled: true
+  config:
+    webhook:
+      address: http://soc-backend:8000/alerts/falco
+
+falco:
+  jsonOutput: true
+  jsonIncludeOutputProperty: true
+  jsonIncludeTagsProperty: true
+  jsonIncludeOutputFieldsProperty: true
+
+  outputs:
+    enabled:
+      - falcosidekick
+

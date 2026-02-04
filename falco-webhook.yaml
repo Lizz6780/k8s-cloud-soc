@@ -1,0 +1,11 @@
+falcosidekick:
+  enabled: true
+
+  service:
+    type: ClusterIP
+    port: 2801
+
+  config:
+    webhook:
+      address: "http://172.18.0.2:8000/alerts/falco"
+

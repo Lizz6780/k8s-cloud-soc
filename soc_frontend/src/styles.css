@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: #0f172a;
+  color: #e5e7eb;
+}
+
+.container {
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+th, td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #334155;
+  text-align: left;
+}
+
+.sev-critical { background-color: #7f1d1d; }
+.sev-warning  { background-color: #78350f; }
+.sev-notice   { background-color: #1e3a8a; }
+
+.filters button {
+  margin-right: 8px;
+  padding: 6px 12px;
+  background: #1f2933;
+  color: #e5e7eb;
+  border: none;
+  cursor: pointer;
+}
+
+.mitre-grid {
+  margin: 20px 0;
+}
+
+.mitre-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.mitre-row strong {
+  width: 180px;
+  font-size: 14px;
+}
+
+.mitre-cells {
+  display: flex;
+  gap: 6px;
+}
+
+.mitre-cell {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.severity-low {
+  background: #2e7d32;
+}
+
+.severity-medium {
+  background: #f9a825;
+}
+
+.severity-high {
+  background: #c62828;
+}
+

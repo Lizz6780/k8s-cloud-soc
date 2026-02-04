@@ -1,0 +1,8 @@
+falcosidekick:
+  enabled: true
+  config:
+    webhook:
+      address: http://soc-backend:8000/alerts/falco
+      method: POST
+      headers:
+        Content-Type: application/json
